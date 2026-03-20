@@ -21,14 +21,13 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: RefractionTest_Mat
-  m_Shader: {fileID: -6465566751694194690, guid: c6479ac50d592554ba1bc3e21a7caa5b,
+  m_Shader: {fileID: -6465566751694194690, guid: 3cf9b47987d6e9a42b7b382285fe39a3,
     type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
   - _SURFACE_TYPE_TRANSPARENT
-  m_InvalidKeywords:
-  - _EMISSION
+  m_InvalidKeywords: []
   m_LightmapFlags: 2
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
@@ -42,6 +41,10 @@ Material:
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
+    - _NormalTexture:
+        m_Texture: {fileID: 2800000, guid: c969be09727756b4bbe862da361443f1, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _Texture2DAsset_51bb93f1abb246f896f122a05be109e6_Out_0:
         m_Texture: {fileID: 2800000, guid: c969be09727756b4bbe862da361443f1, type: 3}
         m_Scale: {x: 1, y: 1}
@@ -71,16 +74,21 @@ Material:
     - _CastShadows: 1
     - _Cull: 2
     - _DstBlend: 10
+    - _Fresnel_Power: 2
+    - _Fresnel_Strength: 1
     - _QueueControl: 0
     - _QueueOffset: 0
     - _ReceiveShadows: 1
-    - _RefractionStrength: 0.92
+    - _RefractionStrength: 0.038
+    - _RefractionTile: 1
     - _SrcBlend: 5
     - _Surface: 1
     - _WorkflowMode: 1
     - _ZTest: 4
     - _ZWrite: 0
     - _ZWriteControl: 0
-    m_Colors: []
+    m_Colors:
+    - _Color: {r: 0.50377357, g: 1, b: 0.50377357, a: 0}
+    - _FresnelColor: {r: 0.013162547, g: 0.9965967, b: 0.15218203, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
